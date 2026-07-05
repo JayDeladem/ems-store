@@ -1,0 +1,599 @@
+/*==================================================
+                GOOGLE FONT IMPORT
+====================================================*/
+
+/*
+    This imports the Poppins font from Google.
+
+    We use one font throughout the website
+    to keep the design consistent.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+
+/*==================================================
+                CSS RESET
+====================================================*/
+
+/*
+    Browsers add their own default spacing.
+
+    We remove everything so every browser
+    starts with the same styling.
+*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+/*==================================================
+                ROOT VARIABLES
+====================================================*/
+
+/*
+    Variables let us reuse colors throughout
+    the website.
+
+    If we later change the brand color,
+    we only change it once here.
+*/
+
+:root{
+
+    --primary:#ff8c32;
+
+    --background:#f8e6d7;
+
+    --black:#000;
+
+    --white:#fff;
+
+    --gray:#555;
+
+    --transition:.35s ease;
+
+}
+
+
+
+/*==================================================
+                GENERAL BODY STYLING
+====================================================*/
+
+/*
+    These styles affect the entire page.
+*/
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--background);
+
+    color:var(--black);
+
+    line-height:1.6;
+
+}
+
+
+
+/*==================================================
+                GLOBAL ELEMENTS
+====================================================*/
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+img{
+
+    display:block;
+
+    width:100%;
+
+}
+
+button{
+
+    border:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+}
+
+
+
+/*==================================================
+                REUSABLE CONTAINER
+====================================================*/
+
+/*
+    Every major section will sit inside
+    a centered container.
+
+    This keeps everything aligned.
+*/
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+
+
+/*==================================================
+                HEADER START
+====================================================*/
+
+/*
+    Flexbox places:
+
+    Logo ---- Navigation ---- Cart
+*/
+
+header{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:25px 0;
+
+}
+
+
+
+/*==================================================
+                LOGO
+====================================================*/
+
+.logo{
+
+    background:var(--primary);
+
+    color:var(--white);
+
+    font-size:2rem;
+
+    font-weight:800;
+
+    padding:4px 12px;
+
+    letter-spacing:2px;
+
+}
+
+
+
+/*==================================================
+                NAVIGATION
+====================================================*/
+
+nav ul{
+
+    display:flex;
+
+    gap:50px;
+
+}
+
+nav a{
+
+    font-size:1rem;
+
+    transition:var(--transition);
+
+}
+
+nav a:hover{
+
+    color:var(--primary);
+
+}
+
+
+
+/*==================================================
+                SHOPPING CART
+====================================================*/
+
+.cart{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:12px 24px;
+
+    border-radius:40px;
+
+    font-size:1.3rem;
+
+}
+
+.cart span{
+
+    font-weight:700;
+
+}
+
+
+
+/*==================================================
+                HERO SECTION
+====================================================*/
+
+/*
+    Two-column layout
+
+    Left = Text
+
+    Right = Image
+*/
+
+.hero{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:60px auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:60px;
+
+}
+
+
+
+/*==================================================
+                HERO TEXT
+====================================================*/
+
+.hero-text h1{
+
+    font-size:4.3rem;
+
+    font-weight:800;
+
+    color:var(--primary);
+
+    line-height:1.15;
+
+    margin-bottom:50px;
+
+}
+
+
+
+/*==================================================
+                SHOP BUTTON
+====================================================*/
+
+.hero button{
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:1rem;
+
+    padding:18px 65px;
+
+    border-radius:8px;
+
+    transition:var(--transition);
+
+}
+
+.hero button:hover{
+
+    transform:translateY(-4px);
+
+}
+
+
+
+/*==================================================
+                HERO IMAGE
+====================================================*/
+
+.hero-image img{
+
+    max-width:550px;
+
+    margin:auto;
+
+}
+
+
+
+/*==================================================
+                ABOUT SECTION
+====================================================*/
+
+.about{
+
+    background:black;
+
+    color:white;
+
+    text-align:center;
+
+    padding:90px 20px;
+
+}
+
+.about-content{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.about p{
+
+    font-size:1.35rem;
+
+}
+
+
+
+/*==================================================
+                PRODUCTS SECTION
+====================================================*/
+
+.products{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:100px auto;
+
+}
+
+
+
+/*==================================================
+                SECTION TITLE
+====================================================*/
+
+.products h2{
+
+    text-align:center;
+
+    font-size:3rem;
+
+    margin-bottom:70px;
+
+}
+
+
+
+/*==================================================
+                PRODUCT GRID
+====================================================*/
+
+/*
+    Creates three equal columns.
+
+    CSS Grid makes layouts much easier
+    than floats.
+*/
+
+.product-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:50px;
+
+}
+
+
+
+/*==================================================
+                PRODUCT CARD
+====================================================*/
+
+.card{
+
+    text-align:center;
+
+}
+
+
+
+/*==================================================
+                PRODUCT IMAGE
+====================================================*/
+
+.card img{
+
+    border-radius:8px;
+
+}
+
+
+
+/*==================================================
+                PRODUCT NAME
+====================================================*/
+
+.card h3{
+
+    font-size:2rem;
+
+    margin:20px 0;
+
+}
+
+/*==================================================
+                PRODUCT PRICE
+====================================================*/
+
+.price{
+
+    font-size:1.2rem;
+
+    font-weight:700;
+
+    color:#000;
+
+    margin:10px 0;
+
+}
+
+
+/*==================================================
+                PRODUCT BUTTON
+====================================================*/
+
+.card button{
+
+    background:var(--primary);
+
+    color:white;
+
+    width:100%;
+
+    padding:18px;
+
+    border-radius:8px;
+
+    transition:var(--transition);
+
+}
+
+.card button:hover{
+
+    transform:translateY(-4px);
+
+}
+
+
+
+/*==================================================
+                FOOTER
+====================================================*/
+
+footer{
+
+    background:black;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:70px 10%;
+
+}
+
+
+
+/*==================================================
+                FOOTER LOGO
+====================================================*/
+
+.footer-logo{
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:3rem;
+
+    font-weight:800;
+
+    padding:4px 18px;
+
+}
+
+
+
+/*==================================================
+                FOOTER TEXT
+====================================================*/
+
+footer p{
+
+    font-size:1.1rem;
+
+}
+
+/*==================================================
+            HAMBURGER MENU ICON
+====================================================*/
+
+.hamburger{
+
+    display:none;
+
+    font-size:2rem;
+
+    cursor:pointer;
+
+    user-select:none;
+
+}
+
+/* Show hamburger only on mobile */
+@media screen and (max-width:768px){
+
+    .hamburger{
+
+        display:block;
+
+    }
+
+}

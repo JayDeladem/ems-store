@@ -1,0 +1,228 @@
+/*==================================================
+            RESPONSIVE DESIGN FILE
+====================================================
+
+    This file handles how the website adapts
+    to different screen sizes:
+
+    - Tablets (1024px and below)
+    - Mobile devices (768px and below)
+    - Small phones (480px and below)
+
+    We follow a MOBILE-FIRST RESPONSIVE APPROACH
+====================================================*/
+
+
+
+/*==================================================
+            TABLETS (1024px and below)
+====================================================*/
+
+@media screen and (max-width:1024px){
+
+    /* HERO SECTION */
+    /* Stack layout vertically for better readability */
+
+    .hero{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+        gap:40px;
+
+    }
+
+    .hero-text h1{
+
+        font-size:3.5rem;
+
+    }
+
+    .hero-image img{
+
+        max-width:420px;
+
+    }
+
+
+
+    /* PRODUCT GRID */
+    /* Reduce from 3 columns → 2 columns */
+
+    .product-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:40px;
+
+    }
+
+
+
+    /* FOOTER */
+    /* Stack footer content vertically */
+
+    footer{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        gap:20px;
+
+    }
+
+}
+
+
+
+/*==================================================
+            MOBILE DEVICES (768px and below)
+====================================================*/
+
+@media screen and (max-width:768px){
+
+    /* NAVIGATION */
+    /* Hide nav for cleaner mobile layout (we'll add hamburger later in JS) */
+
+    nav ul{
+
+        display:none;
+
+    }
+
+
+
+    /* HERO TEXT */
+
+    .hero-text h1{
+
+        font-size:2.8rem;
+
+    }
+
+
+
+    /* SHOP BUTTON */
+
+    .hero button{
+
+        padding:15px 45px;
+
+        font-size:0.95rem;
+
+    }
+
+
+
+    /* ABOUT SECTION */
+
+    .about p{
+
+        font-size:1.1rem;
+
+    }
+
+
+
+    /* PRODUCT GRID */
+    /* 2 columns → 1 column */
+
+    .product-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+    /* PRODUCT TITLE */
+
+    .products h2{
+
+        font-size:2.2rem;
+
+    }
+
+}
+
+
+
+/*==================================================
+            SMALL PHONES (480px and below)
+====================================================*/
+
+@media screen and (max-width:480px){
+
+    /* LOGO */
+
+    .logo{
+
+        font-size:1.5rem;
+
+    }
+
+
+
+    /* CART */
+
+    .cart{
+
+        padding:8px 14px;
+
+        font-size:1rem;
+
+    }
+
+
+
+    /* HERO TEXT */
+
+    .hero-text h1{
+
+        font-size:2.2rem;
+
+    }
+
+
+
+    /* HERO IMAGE */
+
+    .hero-image img{
+
+        max-width:300px;
+
+    }
+
+
+
+    /* PRODUCT CARD TITLE */
+
+    .card h3{
+
+        font-size:1.5rem;
+
+    }
+
+
+
+    /* FOOTER LOGO */
+
+    .footer-logo{
+
+        font-size:2rem;
+
+    }
+
+
+
+    /* FOOTER TEXT */
+
+    footer p{
+
+        font-size:0.95rem;
+
+    }
+
+}
